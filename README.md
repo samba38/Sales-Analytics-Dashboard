@@ -76,7 +76,7 @@ Install frontend dependencies: npm install
 
 Start the React development server: npm start
 
-The application will now be running on http://localhost:3000 (or another port) and will automatically connect to your backend API.
+The application will now be running on https://backendlogic-csvx.onrender.com 
 
 API Endpoints
 The frontend consumes data from the following RESTful API endpoints:
